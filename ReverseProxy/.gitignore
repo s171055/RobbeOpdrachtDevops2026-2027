@@ -3,3 +3,4 @@
 !/Docker-Compose.Yaml
 !/.env.example
 !/Caddyfile
+!/README.md
