@@ -1,0 +1,19 @@
+{
+    auto_https off
+}
+
+http://immich.tail579922.ts.net {
+    reverse_proxy host.docker.internal:2283
+}
+http://crafty.tail579922.ts.net {
+    reverse_proxy host.docker.internal:8443 {
+        header_up X-forwarded-Proto https
+        transport http {
+            tls_insecure_skip_verify
+        }
+    } 
+}
+
+:80 {
+    respond 404
+}

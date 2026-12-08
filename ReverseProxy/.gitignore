@@ -1,0 +1,5 @@
+/*
+!/.gitignore
+!/Docker-Compose.Yaml
+!/.env.example
+!/Caddyfile
