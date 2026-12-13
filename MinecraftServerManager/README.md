@@ -1,0 +1,1 @@
+het initiele wachtwoord vind je in de docker logs, je hebt dit nodig om de eerste keer in te loggen en mogelijks je eigen wachtwoord in te stellen
