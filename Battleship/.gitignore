@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/Docker-Compose.Yaml
+!/tailscale
+tailscale/state
+
+!/site
+
+!/README.md
