@@ -8,7 +8,7 @@ services:
     container_name: dashy
     # Port to serve on (keep container port (second one) as 8080)
     ports:
-      - 8080:8080
+      - 8079:8080
     # Mount a directory containing your conf.yml and any other assets
     volumes:
       - ./user-data:/app/user-data
@@ -26,3 +26,18 @@ services:
       timeout: 10s
       retries: 3
       start_period: 30s
+  
+  tailscale:
+        image: tailscale/tailscale:stable
+        container_name: dashy-tailscale
+        restart: always
+        environment:
+            TS_HOSTNAME: ${TAILSCALE}
+            TS_AUTHKEY: ${TS_AUTHKEY}
+            TS_EXTRA_ARGS: --advertise-tags=tag:server
+            TS_STATE_DIR: /var/lib/tailscale
+            TS_SERVE_CONFIG: /config/serve.json
+            TS_USERSPACE: "true"
+        volumes:
+            - ./tailscale/state:/var/lib/tailscale
+            - ./tailscale/config:/config:ro

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Lissy93/dashy/master/src/utils/config/ConfigSchema.json
+---
+# Page meta info, like heading, footer text and nav links
+pageInfo:
+  title: Hub
+  description: #<insert description here>
