@@ -48,6 +48,9 @@ li{
 footer li{
     margin-left: 3rem;
 }
+footer div.Deployment>ul>li{
+    list-style-type: decimal;
+}
 footer h2{
     padding-bottom: .3rem;
 }
