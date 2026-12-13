@@ -5,6 +5,7 @@
 http://{$IMMICH_ADDRESS} {
     basic_auth {
         {$USERNAME} {$PASW_HASH}
+        {$USERNAME_GUEST} {$PASW_HASH_GUEST}
     }
     reverse_proxy host.docker.internal:2283
 }
@@ -12,6 +13,7 @@ http://{$IMMICH_ADDRESS} {
 http://{$CRAFTY_ADDRESS} {
     basic_auth {
         {$USERNAME} {$PASW_HASH}
+        {$USERNAME_GUEST} {$PASW_HASH_GUEST}
     }
     reverse_proxy https://crafty:8443 {
         transport http {
@@ -23,6 +25,7 @@ http://{$CRAFTY_ADDRESS} {
 http://{$DASHY_ADDRESS} {
     basic_auth {
         {$USERNAME} {$PASW_HASH}
+        {$USERNAME_GUEST} {$PASW_HASH_GUEST}
     }
     reverse_proxy host.docker.internal:8079
 }
@@ -30,6 +33,7 @@ http://{$DASHY_ADDRESS} {
 http://{$DOCUMENTATION_ADDRESS} {
     basic_auth {
         {$USERNAME} {$PASW_HASH}
+        {$USERNAME_GUEST} {$PASW_HASH_GUEST}
     }
     reverse_proxy host.docker.internal:8000
 }
@@ -37,6 +41,7 @@ http://{$DOCUMENTATION_ADDRESS} {
 http://{$BATTLESHIP_ADDRESS} {
     basic_auth {
         {$USERNAME} {$PASW_HASH}
+        {$USERNAME_GUEST} {$PASW_HASH_GUEST}
     }
     reverse_proxy host.docker.internal:8030
 }
@@ -44,6 +49,7 @@ http://{$BATTLESHIP_ADDRESS} {
 http://{$BACKREST_ADDRESS} {
     basic_auth {
         {$USERNAME} {$PASW_HASH}
+        {$USERNAME_GUEST} {$PASW_HASH_GUEST}
     }
     reverse_proxy host.docker.internal:9898
 }
