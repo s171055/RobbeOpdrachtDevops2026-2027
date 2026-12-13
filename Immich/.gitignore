@@ -3,3 +3,5 @@
 !/.gitignore
 !/.env.example
 !/README.md
+!/tailscale
+tailscale/state
