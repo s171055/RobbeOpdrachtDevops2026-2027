@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/Docker-Compose.Yaml
+!/tailscale
+tailscale/state
+
+!/index.html
+!/reset.css
+!/style.css
+
+!/README.md
