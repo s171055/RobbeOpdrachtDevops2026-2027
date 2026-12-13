@@ -2,11 +2,12 @@ services:
   caddy:
     image: caddy:latest
     container_name: caddy
+    env_file: .env
     restart: unless-stopped
     ports:
       - "8080:80"
       - "443:443"
     volumes:
-    - ./Caddyfile:/etc/caddy/Caddyfile
-    - ./data:/data
-    - ./config:/config
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - ./data:/data
+      - ./config:/config

@@ -10,7 +10,7 @@ services:
     environment:
       TZ: Europe/Brussels
     ports:
-      - 2283:2283
+      - 127.0.0.1:2283:2283
     depends_on:
       - redis
       - database
@@ -44,9 +44,11 @@ services:
   tailscale:
     image: tailscale/tailscale:stable
     container_name: immich-tailscale
-    hostname: ${TAILSCALE}
+    extra_hosts:
+      - host.docker.internal:host-gateway
     restart: always
     environment:
+      TS_HOSTNAME: ${TS_HOSTNAME}
       TS_AUTHKEY: ${TS_AUTHKEY}
       TS_EXTRA_ARGS: --advertise-tags=tag:server
       TS_STATE_DIR: /var/lib/tailscale

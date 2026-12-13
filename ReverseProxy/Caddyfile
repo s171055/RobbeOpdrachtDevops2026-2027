@@ -2,16 +2,43 @@
     auto_https off
 }
 
-${IMMICH_ADDRESS} {
-    reverse_proxy localhost:2283
+http://{$IMMICH_ADDRESS} {
+    basic_auth {
+        {$USERNAME} {$PASW_HASH}
+    }
+    reverse_proxy host.docker.internal:2283
 }
 
-${CRAFTY_ADDRESS} {
-    reverse_proxy localhost:8443
+http://{$CRAFTY_ADDRESS} {
+    basic_auth {
+        {$USERNAME} {$PASW_HASH}
+    }
+    reverse_proxy https://crafty:8443 {
+        transport http {
+            tls_insecure_skip_verify
+        }
+    }
 }
 
-${DASHY_ADDRESS} {
-    reverse_proxy localhost:8079
+http://{$DASHY_ADDRESS} {
+    basic_auth {
+        {$USERNAME} {$PASW_HASH}
+    }
+    reverse_proxy host.docker.internal:8079
+}
+
+http://{$DOCUMENTATION_ADDRESS} {
+    basic_auth {
+        {$USERNAME} {$PASW_HASH}
+    }
+    reverse_proxy host.docker.internal:8000
+}
+
+http://{$BATTLESHIP_ADDRESS} {
+    basic_auth {
+        {$USERNAME} {$PASW_HASH}
+    }
+    reverse_proxy host.docker.internal:8030
 }
 
 :80 {
