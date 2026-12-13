@@ -99,6 +99,24 @@
 				</ul>
 			</div>
 		</section>
+		<h3>Dashy</h3>
+		<section id="Dashy">
+			<div class="AlgemeenDoel">
+				<h4>Algemeen doel</h4>
+				<p>navigate tussen services vergemakkelijken</p>
+			</div>
+			<div class="Motivatie">
+				<h4>Motivatie</h4>
+				<p>gemakelijke navigatie tussen services</p>
+			</div>
+			<div class="TechnischeOpmerkingen">
+				<h4>Technische opmerkingen</h4>
+				<ul>
+					<li>de configuratie van het dashboard is opgeslagen in de browser</li>
+					<li>het dashboard kan worden aangepast via het gereedschap icoon in de rechterboven hoek</li>
+				</ul>
+			</div>
+		</section>
 		<h3>Caddy</h3>
 		<section id="Caddy">
 			<div class="AlgemeenDoel">
@@ -112,7 +130,24 @@
 			<div class="TechnischeOpmerkingen">
 				<h4>Technische opmerkingen</h4>
 				<ul>
-					<li></li>
+					<li>de syntax van een Caddyfile is een kleine- beetje anders dan json, haal de syntaxen dus niet door elkaar</li>
+				</ul>
+			</div>
+		</section>
+		<h3>Backrest</h3>
+		<section id="Caddy">
+			<div class="AlgemeenDoel">
+				<h4>Algemeen doel</h4>
+				<p>Automatisch backupen</p>
+			</div>
+			<div class="Motivatie">
+				<h4>Motivatie</h4>
+				<p>Automatisch backupen</p>
+			</div>
+			<div class="TechnischeOpmerkingen">
+				<h4>Technische opmerkingen</h4>
+				<ul>
+					<li>geen</li>
 				</ul>
 			</div>
 		</section>
@@ -120,13 +155,18 @@
 	<footer>
 		<h2>Deployment</h2>
 		<section id="Deployment">
-			<div class="authenticatie">
-				<h4>Athenticatie</h4>
-				<div class="Authenticatie">
-					<h5>Authenticatie</h5>
-					<p>wachtwoord hash krijgen</p>
-					<li>voor 'docker exec -it caddy caddy hash-password --plaintext [insert password here]' uit in de container van de reverse proxy</li>
-				</div>
+			<h4>Op zetten</h4>
+			<div class="Deployment">
+				<p>voer voor elke service 'docker compose up -d' uit in de respectievelijke map</p>
+			</div>
+			<h4>Athenticatie</h4>
+			<div class="Authenticatie">
+				<p>wachtwoord hash krijgen</p>
+				<li>voer 'docker exec -it caddy caddy hash-password --plaintext [insert password here]' uit in de container van de reverse proxy</li>
+			</div>
+			<h4>Dashy dashboard</h4>
+			<div class="Dashy">
+				<p>voer de linken van de services toe via de editr modus van dashy, bereikbaar via het gereedschap icoon in de rechterboven hoek</p>
 			</div>
 		</section>
 	</footer>

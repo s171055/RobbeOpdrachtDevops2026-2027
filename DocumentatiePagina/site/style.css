@@ -25,11 +25,10 @@ main, footer{
 }
 main{
     border-bottom: none;
-}
-main{
     width: 100%;
     display: grid;
     grid-template-columns: 1fr;
+    grid-gap: .3rem;
 }
 section{
     padding: .5rem;
@@ -38,14 +37,17 @@ section p, li{
     margin-left: 1.5rem;
 }
 section > div{
-    padding-bottom: .2rem;
+    padding-bottom: .5rem;
 }
 section > div#TechnischeOpmerkingen{
     padding-bottom: 0rem;
 }
-main li{
+li{
     list-style-type: disc;
 }
 footer li{
-        list-style-type: decimal;
+    margin-left: 3rem;
+}
+footer h2{
+    padding-bottom: .3rem;
 }
