@@ -9,18 +9,18 @@ services:
       - ./site:/usr/share/nginx/html:ro
   
   tailscale:
-        image: tailscale/tailscale:stable
-        container_name: documantation-tailscale
-        extra_hosts:
-          - host.docker.internal:host-gateway
-        restart: always
-        environment:
-            TS_HOSTNAME: ${TS_HOSTNAME}
-            TS_AUTHKEY: ${TS_AUTHKEY}
-            TS_EXTRA_ARGS: --advertise-tags=tag:server
-            TS_STATE_DIR: /var/lib/tailscale
-            TS_SERVE_CONFIG: /config/serve.json
-            TS_USERSPACE: "true"
-        volumes:
-            - ./tailscale/state:/var/lib/tailscale
-            - ./tailscale/config:/config:ro
+    image: tailscale/tailscale:stable
+    container_name: documantation-tailscale
+    extra_hosts:
+      - host.docker.internal:host-gateway
+    restart: always
+    environment:
+        TS_HOSTNAME: documentation
+        TS_AUTHKEY: ${TS_AUTHKEY}
+        TS_EXTRA_ARGS: --advertise-tags=tag:server
+        TS_STATE_DIR: /var/lib/tailscale
+        TS_SERVE_CONFIG: /config/serve.json
+        TS_USERSPACE: "true"
+    volumes:
+        - ./tailscale/state:/var/lib/tailscale
+        - ./tailscale/config:/config:ro

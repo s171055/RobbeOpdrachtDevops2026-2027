@@ -41,6 +41,13 @@ http://{$BATTLESHIP_ADDRESS} {
     reverse_proxy host.docker.internal:8030
 }
 
+http://{$BACKREST_ADDRESS} {
+    basic_auth {
+        {$USERNAME} {$PASW_HASH}
+    }
+    reverse_proxy host.docker.internal:9898
+}
+
 :80 {
     respond 404
 }
