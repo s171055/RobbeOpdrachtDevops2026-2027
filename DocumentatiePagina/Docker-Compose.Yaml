@@ -11,9 +11,11 @@ services:
   tailscale:
         image: tailscale/tailscale:stable
         container_name: documantation-tailscale
+        extra_hosts:
+          - host.docker.internal:host-gateway
         restart: always
         environment:
-            TS_HOSTNAME: ${TAILSCALE}
+            TS_HOSTNAME: ${TS_HOSTNAME}
             TS_AUTHKEY: ${TS_AUTHKEY}
             TS_EXTRA_ARGS: --advertise-tags=tag:server
             TS_STATE_DIR: /var/lib/tailscale

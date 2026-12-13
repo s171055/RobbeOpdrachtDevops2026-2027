@@ -1,0 +1,51 @@
+/* drie basisstijlregels om je te helpen */
+:root {font-size: 62,5%;  /* zet je dit op 62.5%, dan is elke rem 10px waard, anders 16px */ }
+html {box-sizing: border-box;}
+*, *:before, *:after {box-sizing: inherit;}
+
+body{
+    padding: 1rem;
+    background-color: #323234;
+    color: lightgrey;
+}
+h1, h2, h3{
+    font-weight: bold;
+}
+h1{
+    font-size: 2rem;
+}
+h2{
+    font-size: 1.5rem;
+}
+main, footer, section{
+    border: .1rem solid lightgray;
+}
+main, footer{
+    padding: .5rem;
+}
+main{
+    border-bottom: none;
+}
+main{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+section{
+    padding: .5rem;
+}
+section p, li{
+    margin-left: 1.5rem;
+}
+section > div{
+    padding-bottom: .2rem;
+}
+section > div#TechnischeOpmerkingen{
+    padding-bottom: 0rem;
+}
+main li{
+    list-style-type: disc;
+}
+footer li{
+        list-style-type: decimal;
+}

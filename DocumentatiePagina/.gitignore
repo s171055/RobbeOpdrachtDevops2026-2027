@@ -4,8 +4,6 @@
 !/tailscale
 tailscale/state
 
-!/index.html
-!/reset.css
-!/style.css
+!/site
 
 !/README.md
