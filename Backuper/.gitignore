@@ -1,3 +1,7 @@
 /*
 !/.gitignore
 !/Docker-Compose.Yaml
+!/.env.example
+!/README.md
+!/tailscale
+tailscale/state
