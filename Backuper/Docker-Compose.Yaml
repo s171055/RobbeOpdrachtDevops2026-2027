@@ -5,7 +5,7 @@ services:
     restart: unless-stopped
 
     ports:
-      - "127.0.0.1:9898:9898"
+      - "100.119.129.16:9898:9898"
 
     environment:
       - TZ=Europe/Brussels
@@ -16,20 +16,3 @@ services:
       - ./cache:/cache
       - ../:/userdata:ro
       - ./repos:/repos
-  
-  tailscale:
-    image: tailscale/tailscale:stable
-    container_name: backrest-tailscale
-    extra_hosts:
-      - host.docker.internal:host-gateway
-    restart: always
-    environment:
-        TS_HOSTNAME: backrest
-        TS_AUTHKEY: ${TS_AUTHKEY}
-        TS_EXTRA_ARGS: --advertise-tags=tag:server
-        TS_STATE_DIR: /var/lib/tailscale
-        TS_SERVE_CONFIG: /config/serve.json
-        TS_USERSPACE: "true"
-    volumes:
-        - ./tailscale/state:/var/lib/tailscale
-        - ./tailscale/config:/config:ro

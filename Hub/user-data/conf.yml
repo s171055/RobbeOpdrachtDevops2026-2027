@@ -24,8 +24,4 @@ sections:
       - title: Repository
         icon: ''
         url: https://github.com/s171055/RobbeOpdrachtDevops2026-2027
-  - name: Backupservice
-    items:
-      - title: Backrest
-        url: https://backrest.tail579922.ts.net
 pages: []
