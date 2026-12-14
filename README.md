@@ -18,6 +18,7 @@ de .env van Immich bevat daarbovenop ook:
     USER_POSTGRES=[insert username here]
     DB_POSTGRES=[insert databasename here]
 
+Backrest heeft geen .env bestanden
 
 de .env van Caddy bevat:
     IMMICH_ADDRESS=immich.[insert your taiscale here]
