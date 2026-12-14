@@ -1,6 +1,31 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/Lissy93/dashy/master/src/utils/config/ConfigSchema.json
 ---
 # Page meta info, like heading, footer text and nav links
+appConfig:
+  language: nl
 pageInfo:
   title: Hub
-  description: #<insert description here>
+  description: null
+sections:
+  - name: Minecraft related
+    items:
+      - title: Slagschip
+        url: https://battleship.tail579922.ts.net
+      - title: Crafty
+        url: https://crafty.tail579922.ts.net
+  - name: Foto's
+    items:
+      - title: Immich
+        url: https://immich.tail579922.ts.net
+  - name: Documentatie
+    items:
+      - title: Documentatie
+        url: https://documentation.tail579922.ts.net
+      - title: Repository
+        icon: ''
+        url: https://github.com/s171055/RobbeOpdrachtDevops2026-2027
+  - name: Backupservice
+    items:
+      - title: Backrest
+        url: https://backrest.tail579922.ts.net
+pages: []
