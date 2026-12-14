@@ -5,6 +5,7 @@ appConfig:
   language: nl
 pageInfo:
   title: Hub
+  description: #<insert description here>
   description: null
 sections:
   - name: Minecraft related
